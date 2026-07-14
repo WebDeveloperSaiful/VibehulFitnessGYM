@@ -1,1 +1,1 @@
-# VibehulFitnessGYM
+# VibehulGYMCenter
